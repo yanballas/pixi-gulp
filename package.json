@@ -1,0 +1,30 @@
+{
+  "name": "pixi-gulp",
+  "version": "1.0.0",
+  "description": "pixi-gulp",
+  "scripts": {
+    "dev": "gulp dev",
+    "build": "gulp build && gulp serve:prod"
+  },
+  "dependencies": {
+    "core-js": "^3.46.0",
+    "gsap": "^3.13.0",
+    "pixi.js": "^6.5.10",
+    "regenerator-runtime": "^0.14.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "babel-loader": "^10.0.0",
+    "browser-sync": "^3.0.4",
+    "eslint": "^9.38.0",
+    "eslint-config-google": "^0.14.0",
+    "gulp": "^5.0.1",
+    "gulp-cli": "^3.1.0",
+    "gulp-eslint": "^6.0.0",
+    "gulp-replace": "^1.1.4",
+    "prettier": "3.6.2",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1"
+  }
+}
