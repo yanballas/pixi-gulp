@@ -1,22 +1,21 @@
-export const sparksFill = [0xff4500, 0x1e90ff, 0x32cd32];
-
-export const sparksSize = {
-  width: 20,
-  height: 20,
+const charterConfig = {
+  name: "charter",
+  width: 220,
+  height: 264,
+  texture: {
+    path: "./static/charter.png",
+  },
+  startOffset: 10,
+  moveOffsetX: 250,
+  moveOffsetY: 60,
+  moveDuration: 0.5,
 };
 
-export const sparksDuration = 400; // ms
-
-export const goldColor = 0xffd700;
-
-export const particlesDuration = 3000; // ms
-
-export const particlesSpeed = {
-  min: 120, // px/s
-  max: 360, // px/s
+const backgroundConfig = {
+  name: "background",
+  texture: {
+    path: "./static/background.jpg",
+  },
 };
 
-export const particlesCount = {
-  min: 10,
-  max: 20,
-};
+export { charterConfig, backgroundConfig };
