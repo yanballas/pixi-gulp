@@ -17,7 +17,7 @@ export class Spark extends PIXI.Graphics {
     this.fill = fill;
 
     this.beginFill(this.fill);
-    this.drawRect(0, 0, sparksSize.width, sparksSize.height);
+    this.drawCircle(0, 0, sparksSize.width);
     this.endFill();
 
     this.x = this.sparkPosition.x;

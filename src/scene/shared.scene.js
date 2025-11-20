@@ -46,11 +46,14 @@ export class SharedScene extends PIXI.Container {
     const deltaY = endPointY - startY;
     const startTime = performance.now();
 
+    spark.alpha = 1;
+
     const step = (now) => {
       const elapsed = now - startTime;
       const timeSparkFlying = Math.min(1, elapsed / durationMs);
 
       spark.y = startY + deltaY * timeSparkFlying;
+      spark.alpha = 1 - timeSparkFlying;
 
       if (timeSparkFlying < 1 && spark.parent) {
         requestAnimationFrame(step);
@@ -79,6 +82,7 @@ export class SharedScene extends PIXI.Container {
       const particle = new Spark(this.app, { x, y }, goldColor);
       particle.x = x;
       particle.y = y;
+      particle.alpha = 1;
       this.addChild(particle);
       particles.push(particle);
 
@@ -103,6 +107,7 @@ export class SharedScene extends PIXI.Container {
         const { vectorX, vectorY } = vectors[i];
         particle.x = x + vectorX * timeSeconds;
         particle.y = y + vectorY * timeSeconds;
+        particle.alpha = 1 - timeParticlesFlying;
       }
 
       if (timeParticlesFlying < 1) {

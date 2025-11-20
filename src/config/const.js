@@ -1,8 +1,7 @@
 export const sparksFill = [0xff4500, 0x1e90ff, 0x32cd32];
 
 export const sparksSize = {
-  width: 20,
-  height: 20,
+  width: 10,
 };
 
 export const sparksDuration = 400; // ms
